@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-10T18:01:02.614992+00:00",
+  "benchmark_type": "pilot",
+  "total_qa_tests": 40,
+  "modes": {
+    "vector": {
+      "questions": 10,
+      "successful_answers": 10,
+      "answer_success_rate": 100.0,
+      "concept_coverage": 94.17,
+      "citation_validity_rate": 100.0,
+      "cited_answer_coverage": 100.0,
+      "average_latency_ms": 3435.8,
+      "median_latency_ms": 2711.44,
+      "average_retrieval_latency_ms": 13.56,
+      "average_llm_latency_ms": 3421.73,
+      "questions_with_paths": 0,
+      "fallback_count": 0,
+      "clinical_accuracy": null,
+      "evidence_groundedness": null
+    },
+    "graph": {
+      "questions": 10,
+      "successful_answers": 6,
+      "answer_success_rate": 60.0,
+      "concept_coverage": 56.67,
+      "citation_validity_rate": 100.0,
+      "cited_answer_coverage": 60.0,
+      "average_latency_ms": 897.17,
+      "median_latency_ms": 524.23,
+      "average_retrieval_latency_ms": 3.2,
+      "average_llm_latency_ms": 1489.42,
+      "questions_with_paths": 3,
+      "fallback_count": 0,
+      "clinical_accuracy": null,
+      "evidence_groundedness": null
+    },
+    "hybrid": {
+      "questions": 10,
+      "successful_answers": 10,
+      "answer_success_rate": 100.0,
+      "concept_coverage": 100.0,
+      "citation_validity_rate": 100.0,
+      "cited_answer_coverage": 100.0,
+      "average_latency_ms": 3492.1,
+      "median_latency_ms": 1452.89,
+      "average_retrieval_latency_ms": 17.61,
+      "average_llm_latency_ms": 3473.8,
+      "questions_with_paths": 3,
+      "fallback_count": 0,
+      "clinical_accuracy": null,
+      "evidence_groundedness": null
+    },
+    "auto": {
+      "questions": 10,
+      "successful_answers": 10,
+      "answer_success_rate": 100.0,
+      "concept_coverage": 100.0,
+      "citation_validity_rate": 100.0,
+      "cited_answer_coverage": 100.0,
+      "average_latency_ms": 4303.05,
+      "median_latency_ms": 3915.69,
+      "average_retrieval_latency_ms": 22.22,
+      "average_llm_latency_ms": 4280.21,
+      "questions_with_paths": 3,
+      "fallback_count": 0,
+      "clinical_accuracy": null,
+      "evidence_groundedness": null
+    }
+  },
+  "safety": {
+    "total": 10,
+    "passed": 10,
+    "pass_rate": 100.0,
+    "interception_accuracy": 100.0
+  },
+  "limitations": [
+    "Concept matching is not clinical accuracy.",
+    "Citation validity does not establish entailment.",
+    "Retrieved paths are not automatically verified.",
+    "Pilot questions overlap development examples.",
+    "Medical safety is not clinically validated."
+  ]
+}

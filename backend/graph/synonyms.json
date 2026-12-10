@@ -1,0 +1,72 @@
+
+{
+    "type 2 diabetes": [
+        "t2dm",
+        "t2d",
+        "type ii diabetes",
+        "type 2 diabetes mellitus"
+    ],
+    "diabetes": [
+        "diabetes mellitus",
+        "sugar disease"
+    ],
+    "hypertension": [
+        "high blood pressure",
+        "htn"
+    ],
+    "chronic kidney disease": [
+        "ckd",
+        "chronic renal disease",
+        "chronic renal insufficiency"
+    ],
+    "heart failure": [
+        "hf",
+        "cardiac failure"
+    ],
+    "atrial fibrillation": [
+        "afib",
+        "af"
+    ],
+    "coronary artery disease": [
+        "cad",
+        "coronary heart disease",
+        "chd"
+    ],
+    "myocardial infarction": [
+        "heart attack",
+        "mi"
+    ],
+    "hypoglycemia": [
+        "low blood sugar",
+        "low blood glucose"
+    ],
+    "hyperglycemia": [
+        "high blood sugar",
+        "high blood glucose"
+    ],
+    "diuretic": [
+        "water pill"
+    ],
+    "hba1c": [
+        "a1c",
+        "hemoglobin a1c",
+        "glycated hemoglobin"
+    ],
+    "egfr": [
+        "estimated glomerular filtration rate"
+    ],
+    "albuminuria": [
+        "albumin in urine"
+    ],
+    "dyspnea": [
+        "shortness of breath",
+        "breathlessness"
+    ],
+    "edema": [
+        "oedema",
+        "swelling"
+    ],
+    "obesity": [
+        "obese"
+    ]
+}

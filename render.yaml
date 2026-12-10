@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: cardiograph-ai-backend
+    runtime: docker
+    plan: free
+
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+
+    healthCheckPath: /health
+
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+
+      - key: LLM_MODEL
+        value: openai/gpt-oss-20b
+
+      - key: ASR_MODEL
+        value: whisper-large-v3-turbo
+
+      - key: APP_ENV
+        value: production
+
+      - key: ALLOWED_ORIGINS
+        sync: false

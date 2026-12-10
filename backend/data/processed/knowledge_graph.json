@@ -1,0 +1,3049 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "Type 2 Diabetes",
+      "type": "Disease",
+      "id": "type_2_diabetes"
+    },
+    {
+      "name": "Overweight or obesity",
+      "type": "RiskFactor",
+      "id": "overweight_or_obesity"
+    },
+    {
+      "name": "Family history of diabetes",
+      "type": "RiskFactor",
+      "id": "family_history_of_diabetes"
+    },
+    {
+      "name": "Hypertension",
+      "type": "Disease",
+      "id": "hypertension"
+    },
+    {
+      "name": "Diabetes mellitus",
+      "type": "Disease",
+      "id": "diabetes"
+    },
+    {
+      "name": "Glucose blood test",
+      "type": "Test",
+      "id": "glucose_blood_test"
+    },
+    {
+      "name": "A1C test",
+      "type": "Test",
+      "id": "a1c_test"
+    },
+    {
+      "name": "Insulin",
+      "type": "Drug",
+      "id": "insulin"
+    },
+    {
+      "name": "Feeling very thirsty",
+      "type": "Symptom",
+      "id": "feeling_very_thirsty"
+    },
+    {
+      "name": "Feeling very hungry",
+      "type": "Symptom",
+      "id": "feeling_very_hungry"
+    },
+    {
+      "name": "Prediabetes",
+      "type": "Disease",
+      "id": "prediabetes"
+    },
+    {
+      "name": "Polycystic ovary syndrome (PCOS)",
+      "type": "RiskFactor",
+      "id": "polycystic_ovary_syndrome_pcos"
+    },
+    {
+      "name": "African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander",
+      "type": "RiskFactor",
+      "id": "african_american_american_indian_asian_american_hispanic_latino_or_pacific_islander"
+    },
+    {
+      "name": "Type 1 diabetes",
+      "type": "Disease",
+      "id": "type_1_diabetes"
+    },
+    {
+      "name": "Genes",
+      "type": "RiskFactor",
+      "id": "genes"
+    },
+    {
+      "name": "Heart Attack",
+      "type": "Disease",
+      "id": "myocardial_infarction"
+    },
+    {
+      "name": "Stroke",
+      "type": "Disease",
+      "id": "stroke"
+    },
+    {
+      "name": "Heart Failure",
+      "type": "Disease",
+      "id": "heart_failure"
+    },
+    {
+      "name": "Kidney Failure",
+      "type": "Complication",
+      "id": "kidney_failure"
+    },
+    {
+      "name": "Chronic Kidney Disease",
+      "type": "Disease",
+      "id": "chronic_kidney_disease"
+    },
+    {
+      "name": "Blood test",
+      "type": "Test",
+      "id": "blood_test"
+    },
+    {
+      "name": "Urine test",
+      "type": "Test",
+      "id": "urine_test"
+    },
+    {
+      "name": "Fatigue",
+      "type": "Symptom",
+      "id": "fatigue"
+    },
+    {
+      "name": "Smoking",
+      "type": "RiskFactor",
+      "id": "smoking"
+    },
+    {
+      "name": "Atrial fibrillation",
+      "type": "Disease",
+      "id": "atrial_fibrillation"
+    },
+    {
+      "name": "Dizziness",
+      "type": "Symptom",
+      "id": "dizziness"
+    },
+    {
+      "name": "Pounding heartbeat",
+      "type": "Symptom",
+      "id": "pounding_heartbeat"
+    },
+    {
+      "name": "Extreme fatigue",
+      "type": "Symptom",
+      "id": "extreme_fatigue"
+    },
+    {
+      "name": "Heart palpitations",
+      "type": "Symptom",
+      "id": "heart_palpitations"
+    },
+    {
+      "name": "Trouble breathing",
+      "type": "Symptom",
+      "id": "trouble_breathing"
+    },
+    {
+      "name": "Fainting",
+      "type": "Symptom",
+      "id": "fainting"
+    },
+    {
+      "name": "Low blood pressure",
+      "type": "Symptom",
+      "id": "low_blood_pressure"
+    },
+    {
+      "name": "Coronary artery disease",
+      "type": "RiskFactor",
+      "id": "coronary_artery_disease"
+    },
+    {
+      "name": "Aging",
+      "type": "RiskFactor",
+      "id": "aging"
+    },
+    {
+      "name": "Obesity",
+      "type": "Disease",
+      "id": "obesity"
+    },
+    {
+      "name": "Heart disease",
+      "type": "Complication",
+      "id": "heart_disease"
+    },
+    {
+      "name": "Metabolic syndrome",
+      "type": "Complication",
+      "id": "metabolic_syndrome"
+    },
+    {
+      "name": "Osteoarthritis",
+      "type": "Complication",
+      "id": "osteoarthritis"
+    },
+    {
+      "name": "Sleep apnea",
+      "type": "Complication",
+      "id": "sleep_apnea"
+    },
+    {
+      "name": "Fertility problems",
+      "type": "Complication",
+      "id": "fertility_problems"
+    },
+    {
+      "name": "Genetic makeup",
+      "type": "RiskFactor",
+      "id": "genetic_makeup"
+    },
+    {
+      "name": "Eating habits",
+      "type": "RiskFactor",
+      "id": "eating_habits"
+    },
+    {
+      "name": "Physical activity level",
+      "type": "RiskFactor",
+      "id": "physical_activity_level"
+    },
+    {
+      "name": "BMI",
+      "type": "Test",
+      "id": "bmi"
+    },
+    {
+      "name": "Weight-loss medicines",
+      "type": "Drug",
+      "id": "weight_loss_medicines"
+    },
+    {
+      "name": "High cholesterol",
+      "type": "RiskFactor",
+      "id": "high_cholesterol"
+    },
+    {
+      "name": "High blood glucose",
+      "type": "RiskFactor",
+      "id": "hyperglycemia"
+    },
+    {
+      "name": "Atherosclerosis",
+      "type": "Disease",
+      "id": "atherosclerosis"
+    },
+    {
+      "name": "Carotid Artery Disease",
+      "type": "Disease",
+      "id": "carotid_artery_disease"
+    },
+    {
+      "name": "Peripheral Arterial Disease",
+      "type": "Disease",
+      "id": "peripheral_arterial_disease"
+    },
+    {
+      "name": "Inactive lifestyle",
+      "type": "RiskFactor",
+      "id": "inactive_lifestyle"
+    },
+    {
+      "name": "Physical exam",
+      "type": "Test",
+      "id": "physical_exam"
+    },
+    {
+      "name": "Kidney disease",
+      "type": "Disease",
+      "id": "kidney_disease"
+    },
+    {
+      "name": "Family history of kidney failure",
+      "type": "RiskFactor",
+      "id": "family_history_of_kidney_failure"
+    },
+    {
+      "name": "Creatinine urine test",
+      "type": "Test",
+      "id": "creatinine_urine_test"
+    },
+    {
+      "name": "eGFR Blood Test",
+      "type": "Test",
+      "id": "egfr_blood_test"
+    },
+    {
+      "name": "Diabetes medicines",
+      "type": "Drug",
+      "id": "diabetes_medicines"
+    },
+    {
+      "name": "Diabetic Neuropathy",
+      "type": "Disease",
+      "id": "diabetic_neuropathy"
+    },
+    {
+      "name": "Numbness",
+      "type": "Symptom",
+      "id": "numbness"
+    },
+    {
+      "name": "Problems with sexual function",
+      "type": "Symptom",
+      "id": "problems_with_sexual_function"
+    },
+    {
+      "name": "Urinary problems",
+      "type": "Symptom",
+      "id": "urinary_problems"
+    },
+    {
+      "name": "Nerve tests",
+      "type": "Test",
+      "id": "nerve_tests"
+    },
+    {
+      "name": "Diabetic retinopathy",
+      "type": "Disease",
+      "id": "diabetic_retinopathy"
+    },
+    {
+      "name": "Diabetic macular edema",
+      "type": "Disease",
+      "id": "diabetic_macular_edema"
+    },
+    {
+      "name": "Glaucoma",
+      "type": "Disease",
+      "id": "glaucoma"
+    },
+    {
+      "name": "Cataract",
+      "type": "Disease",
+      "id": "cataract"
+    },
+    {
+      "name": "Long duration of diabetes",
+      "type": "RiskFactor",
+      "id": "long_duration_of_diabetes"
+    },
+    {
+      "name": "Poor glucose control",
+      "type": "RiskFactor",
+      "id": "poor_glucose_control"
+    },
+    {
+      "name": "Retinal detachment",
+      "type": "Complication",
+      "id": "retinal_detachment"
+    },
+    {
+      "name": "Peripheral artery disease",
+      "type": "Disease",
+      "id": "peripheral_artery_disease"
+    },
+    {
+      "name": "Vertebral artery disease",
+      "type": "Disease",
+      "id": "vertebral_artery_disease"
+    },
+    {
+      "name": "Mesenteric artery ischemia",
+      "type": "Disease",
+      "id": "mesenteric_artery_ischemia"
+    },
+    {
+      "name": "Bruit",
+      "type": "Symptom",
+      "id": "bruit"
+    },
+    {
+      "name": "Pain in legs",
+      "type": "Symptom",
+      "id": "pain_in_legs"
+    },
+    {
+      "name": "Weakness or numbness on one side of the body or face",
+      "type": "Symptom",
+      "id": "weakness_or_numbness_on_one_side_of_the_body_or_face"
+    },
+    {
+      "name": "Severe pain after meals",
+      "type": "Symptom",
+      "id": "severe_pain_after_meals"
+    },
+    {
+      "name": "High blood cholesterol",
+      "type": "RiskFactor",
+      "id": "high_blood_cholesterol"
+    },
+    {
+      "name": "Pain",
+      "type": "Symptom",
+      "id": "pain"
+    },
+    {
+      "name": "Weak or absent pulses",
+      "type": "Symptom",
+      "id": "weak_or_absent_pulses"
+    },
+    {
+      "name": "Sores or wounds",
+      "type": "Symptom",
+      "id": "sores_or_wounds"
+    },
+    {
+      "name": "Pale or bluish color",
+      "type": "Symptom",
+      "id": "pale_or_bluish_color"
+    },
+    {
+      "name": "Erectile dysfunction",
+      "type": "Symptom",
+      "id": "erectile_dysfunction"
+    },
+    {
+      "name": "Imaging tests",
+      "type": "Test",
+      "id": "imaging_tests"
+    },
+    {
+      "name": "Amputation",
+      "type": "Complication",
+      "id": "amputation"
+    },
+    {
+      "name": "ZITUVIMET",
+      "type": "Drug",
+      "id": "zituvimet"
+    },
+    {
+      "name": "Type 1 Diabetes Mellitus",
+      "type": "Disease",
+      "id": "type_1_diabetes_mellitus"
+    },
+    {
+      "name": "Metabolic Acidosis",
+      "type": "Disease",
+      "id": "metabolic_acidosis"
+    },
+    {
+      "name": "Diabetic Ketoacidosis",
+      "type": "Disease",
+      "id": "diabetic_ketoacidosis"
+    },
+    {
+      "name": "Hypersensitivity Reaction",
+      "type": "Disease",
+      "id": "hypersensitivity_reaction"
+    },
+    {
+      "name": "Carbonic Anhydrase Inhibitors",
+      "type": "Drug",
+      "id": "carbonic_anhydrase_inhibitors"
+    },
+    {
+      "name": "Insulin Secretagogues",
+      "type": "Drug",
+      "id": "insulin_secretagogues"
+    },
+    {
+      "name": "Alcohol",
+      "type": "Drug",
+      "id": "alcohol"
+    },
+    {
+      "name": "Empagliflozin",
+      "type": "Drug",
+      "id": "empagliflozin"
+    },
+    {
+      "name": "canagliflozin",
+      "type": "Drug",
+      "id": "canagliflozin"
+    },
+    {
+      "name": "cardiovascular disease",
+      "type": "Disease",
+      "id": "cardiovascular_disease"
+    },
+    {
+      "name": "UGT enzyme inducers",
+      "type": "Drug",
+      "id": "ugt_enzyme_inducers"
+    },
+    {
+      "name": "digoxin",
+      "type": "Drug",
+      "id": "digoxin"
+    },
+    {
+      "name": "lithium",
+      "type": "Drug",
+      "id": "lithium"
+    },
+    {
+      "name": "Semaglutide",
+      "type": "Drug",
+      "id": "semaglutide"
+    },
+    {
+      "name": "Major Adverse Cardiovascular Events",
+      "type": "Disease",
+      "id": "major_adverse_cardiovascular_events"
+    },
+    {
+      "name": "Medullary Thyroid Carcinoma",
+      "type": "Disease",
+      "id": "medullary_thyroid_carcinoma"
+    },
+    {
+      "name": "Multiple Endocrine Neoplasia Syndrome Type 2",
+      "type": "Disease",
+      "id": "multiple_endocrine_neoplasia_syndrome_type_2"
+    },
+    {
+      "name": "Insulin Secretagogue",
+      "type": "Drug",
+      "id": "insulin_secretagogue"
+    },
+    {
+      "name": "Levothyroxine",
+      "type": "Drug",
+      "id": "levothyroxine"
+    },
+    {
+      "name": "Liraglutide injection",
+      "type": "Drug",
+      "id": "liraglutide_injection"
+    },
+    {
+      "name": "dulaglutide",
+      "type": "Drug",
+      "id": "dulaglutide"
+    },
+    {
+      "name": "warfarin",
+      "type": "Drug",
+      "id": "warfarin"
+    },
+    {
+      "name": "sulfonylurea",
+      "type": "Drug",
+      "id": "sulfonylurea"
+    },
+    {
+      "name": "Glipizide",
+      "type": "Drug",
+      "id": "glipizide"
+    },
+    {
+      "name": "Miconazole",
+      "type": "Drug",
+      "id": "miconazole"
+    },
+    {
+      "name": "Fluconazole",
+      "type": "Drug",
+      "id": "fluconazole"
+    },
+    {
+      "name": "Colesevelam",
+      "type": "Drug",
+      "id": "colesevelam"
+    },
+    {
+      "name": "Non‑steroidal anti‑inflammatory agents",
+      "type": "Drug",
+      "id": "non_steroidal_anti_inflammatory_agents"
+    },
+    {
+      "name": "Thiazides",
+      "type": "Drug",
+      "id": "thiazides"
+    },
+    {
+      "name": "Corticosteroids",
+      "type": "Drug",
+      "id": "corticosteroids"
+    },
+    {
+      "name": "Phenothiazines",
+      "type": "Drug",
+      "id": "phenothiazines"
+    },
+    {
+      "name": "Calcium channel blocking drugs",
+      "type": "Drug",
+      "id": "calcium_channel_blocking_drugs"
+    },
+    {
+      "name": "Beta‑adrenergic blocking agents",
+      "type": "Drug",
+      "id": "beta_adrenergic_blocking_agents"
+    },
+    {
+      "name": "Glimepiride",
+      "type": "Drug",
+      "id": "glimepiride"
+    },
+    {
+      "name": "Rifampin",
+      "type": "Drug",
+      "id": "rifampin"
+    },
+    {
+      "name": "Pioglitazone",
+      "type": "Drug",
+      "id": "pioglitazone"
+    },
+    {
+      "name": "Gemfibrozil",
+      "type": "Drug",
+      "id": "gemfibrozil"
+    },
+    {
+      "name": "Topiramate",
+      "type": "Drug",
+      "id": "topiramate"
+    },
+    {
+      "name": "Insulin glargine",
+      "type": "Drug",
+      "id": "insulin_glargine"
+    },
+    {
+      "name": "Enalapril maleate",
+      "type": "Drug",
+      "id": "enalapril_maleate"
+    },
+    {
+      "name": "Angioedema",
+      "type": "Complication",
+      "id": "angioedema"
+    },
+    {
+      "name": "Hereditary angioedema",
+      "type": "Disease",
+      "id": "hereditary_angioedema"
+    },
+    {
+      "name": "Aliskiren",
+      "type": "Drug",
+      "id": "aliskiren"
+    },
+    {
+      "name": "Thiazide-type diuretics",
+      "type": "Drug",
+      "id": "thiazide_type_diuretics"
+    },
+    {
+      "name": "NSAIDs",
+      "type": "Drug",
+      "id": "nsaids"
+    },
+    {
+      "name": "Ramipril",
+      "type": "Drug",
+      "id": "ramipril"
+    },
+    {
+      "name": "Hyperkalemia",
+      "type": "Complication",
+      "id": "hyperkalemia"
+    },
+    {
+      "name": "Potassium-sparing diuretics",
+      "type": "Drug",
+      "id": "potassium_sparing_diuretics"
+    },
+    {
+      "name": "Entresto",
+      "type": "Drug",
+      "id": "entresto"
+    },
+    {
+      "name": "nephrotic syndrome",
+      "type": "Disease",
+      "id": "nephrotic_syndrome"
+    },
+    {
+      "name": "anuria",
+      "type": "Disease",
+      "id": "anuria"
+    },
+    {
+      "name": "Cirrhosis of the liver",
+      "type": "Disease",
+      "id": "cirrhosis_of_the_liver"
+    },
+    {
+      "name": "Renal disease",
+      "type": "Disease",
+      "id": "renal_disease"
+    },
+    {
+      "name": "Furosemide",
+      "type": "Drug",
+      "id": "furosemide"
+    },
+    {
+      "name": "Aminoglycoside antibiotics",
+      "type": "Drug",
+      "id": "aminoglycoside_antibiotics"
+    },
+    {
+      "name": "Ethacrynic acid",
+      "type": "Drug",
+      "id": "ethacrynic_acid"
+    },
+    {
+      "name": "Cisplatin",
+      "type": "Drug",
+      "id": "cisplatin"
+    },
+    {
+      "name": "Spironolactone",
+      "type": "Drug",
+      "id": "spironolactone"
+    },
+    {
+      "name": "Addison's disease",
+      "type": "Disease",
+      "id": "addison_s_disease"
+    },
+    {
+      "name": "Losartan",
+      "type": "Drug",
+      "id": "losartan"
+    },
+    {
+      "name": "Telmisartan",
+      "type": "Drug",
+      "id": "telmisartan"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "type": "Disease",
+      "id": "hyperlipidemia"
+    },
+    {
+      "name": "Atorvastatin",
+      "type": "Drug",
+      "id": "atorvastatin"
+    },
+    {
+      "name": "Primary hyperlipidemia",
+      "type": "Disease",
+      "id": "primary_hyperlipidemia"
+    },
+    {
+      "name": "Acute liver failure",
+      "type": "Disease",
+      "id": "acute_liver_failure"
+    },
+    {
+      "name": "Cyclosporine",
+      "type": "Drug",
+      "id": "cyclosporine"
+    },
+    {
+      "name": "Rosuvastatin",
+      "type": "Drug",
+      "id": "rosuvastatin"
+    },
+    {
+      "name": "Decompensated cirrhosis",
+      "type": "Disease",
+      "id": "decompensated_cirrhosis"
+    },
+    {
+      "name": "Simvastatin",
+      "type": "Drug",
+      "id": "simvastatin"
+    },
+    {
+      "name": "Cerebrovascular disease",
+      "type": "Disease",
+      "id": "cerebrovascular_disease"
+    },
+    {
+      "name": "Peripheral vascular disease",
+      "type": "Disease",
+      "id": "peripheral_vascular_disease"
+    },
+    {
+      "name": "Apixaban",
+      "type": "Drug",
+      "id": "apixaban"
+    },
+    {
+      "name": "Nonvalvular atrial fibrillation",
+      "type": "Disease",
+      "id": "nonvalvular_atrial_fibrillation"
+    },
+    {
+      "name": "Deep vein thrombosis",
+      "type": "Disease",
+      "id": "deep_vein_thrombosis"
+    },
+    {
+      "name": "Pulmonary embolism",
+      "type": "Disease",
+      "id": "pulmonary_embolism"
+    },
+    {
+      "name": "Systemic embolism",
+      "type": "Disease",
+      "id": "systemic_embolism"
+    },
+    {
+      "name": "Ketoconazole",
+      "type": "Drug",
+      "id": "ketoconazole"
+    },
+    {
+      "name": "Ritonavir",
+      "type": "Drug",
+      "id": "ritonavir"
+    },
+    {
+      "name": "Clarithromycin",
+      "type": "Drug",
+      "id": "clarithromycin"
+    },
+    {
+      "name": "Aspirin",
+      "type": "Drug",
+      "id": "aspirin"
+    },
+    {
+      "name": "Antibiotic",
+      "type": "Drug",
+      "id": "antibiotic"
+    },
+    {
+      "name": "Antifungal",
+      "type": "Drug",
+      "id": "antifungal"
+    },
+    {
+      "name": "Botanical",
+      "type": "Drug",
+      "id": "botanical"
+    },
+    {
+      "name": "Clopidogrel",
+      "type": "Drug",
+      "id": "clopidogrel"
+    },
+    {
+      "name": "Opioids",
+      "type": "Drug",
+      "id": "opioids"
+    },
+    {
+      "name": "Nonsteroidal anti-inflammatory drugs",
+      "type": "Drug",
+      "id": "nonsteroidal_anti_inflammatory_drugs"
+    },
+    {
+      "name": "Selective serotonin reuptake inhibitors",
+      "type": "Drug",
+      "id": "selective_serotonin_reuptake_inhibitors"
+    },
+    {
+      "name": "Serotonin norepinephrine reuptake inhibitors",
+      "type": "Drug",
+      "id": "serotonin_norepinephrine_reuptake_inhibitors"
+    },
+    {
+      "name": "Other antiplatelet agents",
+      "type": "Drug",
+      "id": "other_antiplatelet_agents"
+    },
+    {
+      "name": "Repaglinide",
+      "type": "Drug",
+      "id": "repaglinide"
+    },
+    {
+      "name": "Amiodarone",
+      "type": "Drug",
+      "id": "amiodarone"
+    },
+    {
+      "name": "Verapamil",
+      "type": "Drug",
+      "id": "verapamil"
+    },
+    {
+      "name": "Diabetic Kidney Disease",
+      "type": "Disease",
+      "id": "diabetic_kidney_disease"
+    },
+    {
+      "name": "HbA1c Test",
+      "type": "Test",
+      "id": "hba1c"
+    },
+    {
+      "name": "Increased thirst",
+      "type": "Symptom",
+      "id": "increased_thirst"
+    },
+    {
+      "name": "Increased urination",
+      "type": "Symptom",
+      "id": "increased_urination"
+    },
+    {
+      "name": "Increased hunger",
+      "type": "Symptom",
+      "id": "increased_hunger"
+    },
+    {
+      "name": "Blurred vision",
+      "type": "Symptom",
+      "id": "blurred_vision"
+    },
+    {
+      "name": "Unexplained weight loss",
+      "type": "Symptom",
+      "id": "unexplained_weight_loss"
+    }
+  ],
+  "edges": [
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fdd0255-0055-65f3-b2c0-db8fbb87beae",
+      "evidence": "Empagliflozin, when used as a component of SYNJARDY or SYNJARDY XR, is indicated in adults with type 2 diabetes mellitus",
+      "review_status": "unreviewed",
+      "source": "type_2_diabetes",
+      "target": "empagliflozin",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus.",
+      "review_status": "unreviewed",
+      "source": "type_2_diabetes",
+      "target": "semaglutide",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a4716d0-9c9c-4bc3-a8f1-6784599aae89",
+      "evidence": "To reduce the risk of major adverse cardiovascular events (cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke) in adults with type 2 diabetes mellitus who have established cardiovascular disease or multiple cardiovascular risk factors.",
+      "review_status": "unreviewed",
+      "source": "type_2_diabetes",
+      "target": "major_adverse_cardiovascular_events",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "Glipizide Tablets USP are indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus.",
+      "review_status": "unreviewed",
+      "source": "type_2_diabetes",
+      "target": "glipizide",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "Pioglitazone tablets are indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus in multiple clinical settings [see Clinical Studies (14) ] .",
+      "review_status": "unreviewed",
+      "source": "type_2_diabetes",
+      "target": "pioglitazone",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "Kidney damage from diabetes is called diabetic kidney disease, or diabetic nephropathy.",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "diabetic_kidney_disease",
+      "key": "curated_HAS_COMPLICATION"
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "A1C test , which measures your average blood glucose level over the past 3 months.",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "hba1c",
+      "key": "curated_DIAGNOSED_BY"
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "Type 2 diabetes may be caused by a combination of factors: Being overweight or having obesity",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "obesity",
+      "key": "curated_RISK_FACTOR"
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "increased_thirst",
+      "key": "curated_PRESENTS_WITH"
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "increased_urination",
+      "key": "curated_PRESENTS_WITH"
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "increased_hunger",
+      "key": "curated_PRESENTS_WITH"
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "fatigue",
+      "key": "curated_PRESENTS_WITH"
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "blurred_vision",
+      "key": "curated_PRESENTS_WITH"
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetestype2.html",
+      "evidence": "The symptoms can include: Increased thirst and urination Increased hunger Feeling tired Blurred vision Numbness or tingling in the feet or hands Sores that do not heal Unexplained weight loss",
+      "review_status": "source_curated",
+      "source": "type_2_diabetes",
+      "target": "unexplained_weight_loss",
+      "key": "curated_PRESENTS_WITH"
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/highbloodpressure.html",
+      "evidence": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure .",
+      "review_status": "source_curated",
+      "source": "hypertension",
+      "target": "heart_failure",
+      "key": "curated_HAS_COMPLICATION"
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/highbloodpressure.html",
+      "evidence": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure .",
+      "review_status": "source_curated",
+      "source": "hypertension",
+      "target": "stroke",
+      "key": "curated_HAS_COMPLICATION"
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/highbloodpressure.html",
+      "evidence": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure .",
+      "review_status": "source_curated",
+      "source": "hypertension",
+      "target": "myocardial_infarction",
+      "key": "curated_HAS_COMPLICATION"
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/highbloodpressure.html",
+      "evidence": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure .",
+      "review_status": "source_curated",
+      "source": "hypertension",
+      "target": "kidney_failure",
+      "key": "curated_HAS_COMPLICATION"
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "your health care provider will use one or more glucose blood tests .",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "glucose_blood_test",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "including the A1C test .",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "a1c_test",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "you will need to take daily doses of insulin, either by injection or through a special pump.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "insulin",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Feeling very thirsty",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "feeling_very_thirsty",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Feeling very hungry",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "feeling_very_hungry",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Are overweight or have obesity.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "overweight_or_obesity",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Have a family history of diabetes.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "family_history_of_diabetes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Have prediabetes .",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "prediabetes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "such as high blood pressure or polycystic ovary syndrome (PCOS).",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "hypertension",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "high blood pressure",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "hypertension",
+      "key": 1
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "such as high blood pressure or polycystic ovary syndrome (PCOS).",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "polycystic_ovary_syndrome_pcos",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Are African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "african_american_american_indian_asian_american_hispanic_latino_or_pacific_islander",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "Diabetes is the leading cause of kidney disease",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "kidney_disease",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "high blood glucose levels from diabetes can damage the blood vessels in your kidneys.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "hyperglycemia",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "Have an inactive lifestyle",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "inactive_lifestyle",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "Have a family history of kidney failure",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "family_history_of_kidney_failure",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Diabetic retinopathy , which is the leading cause of blindness in American adults.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "diabetic_retinopathy",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Diabetic macular edema (DME) , which happens when blood vessels in the retina leak fluid into the macula (the part of the retina needed for sharp, central vision).",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "diabetic_macular_edema",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Glaucoma , a group of eye diseases that can damage the optic nerve (the bundle of nerves that connects the eye to the brain). Glaucoma from diabetes happens when the blood vessels in the front of your eye are damaged, and new blood vessels grow near the iris (the colored part of your eye).",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "glaucoma",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Cataract , which is the leading cause of blindness worldwide. It happens when the clear lens in the front of your eye becomes cloudy.",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "cataract",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Have had diabetes for a long time",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "long_duration_of_diabetes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Don't have good control over your high blood glucose",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "poor_glucose_control",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "Have high blood cholesterol",
+      "review_status": "unreviewed",
+      "source": "diabetes",
+      "target": "high_cholesterol",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetes.html",
+      "evidence": "Researchers think type 1 diabetes is caused by genes and factors in the environment that might trigger the disease.",
+      "review_status": "unreviewed",
+      "source": "type_1_diabetes",
+      "target": "genes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/chronickidneydisease.html",
+      "evidence": "Diabetes and high blood pressure are the most common causes of CKD.",
+      "review_status": "unreviewed",
+      "source": "chronic_kidney_disease",
+      "target": "diabetes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/chronickidneydisease.html",
+      "evidence": "Diabetes and high blood pressure are the most common causes of CKD.",
+      "review_status": "source_curated",
+      "source": "chronic_kidney_disease",
+      "target": "diabetes",
+      "key": "curated_RISK_FACTOR"
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/chronickidneydisease.html",
+      "evidence": "Diabetes and high blood pressure are the most common causes of CKD.",
+      "review_status": "unreviewed",
+      "source": "chronic_kidney_disease",
+      "target": "hypertension",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/chronickidneydisease.html",
+      "evidence": "Diabetes and high blood pressure are the most common causes of CKD.",
+      "review_status": "source_curated",
+      "source": "chronic_kidney_disease",
+      "target": "hypertension",
+      "key": "curated_RISK_FACTOR"
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/chronickidneydisease.html",
+      "evidence": "Blood and urine tests are the only way to know if you have kidney disease.",
+      "review_status": "unreviewed",
+      "source": "chronic_kidney_disease",
+      "target": "blood_test",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/chronickidneydisease.html",
+      "evidence": "Blood and urine tests are the only way to know if you have kidney disease.",
+      "review_status": "unreviewed",
+      "source": "chronic_kidney_disease",
+      "target": "urine_test",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "dizziness",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "fatigue",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "This can cause symptoms such as dizziness , fatigue , and a pounding heartbeat.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "pounding_heartbeat",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "Extreme fatigue, which is the most common symptom",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "extreme_fatigue",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "Heart palpitations (the feeling that your heart is skipping a beat, fluttering, pounding, or beating too hard or too fast)",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "heart_palpitations",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "Trouble breathing , especially when lying down or when exercising",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "trouble_breathing",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "Dizziness or fainting",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "fainting",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "Low blood pressure",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "low_blood_pressure",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "high blood pressure , coronary artery disease , congenital heart defects , infections, and aging.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "hypertension",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "high blood pressure , coronary artery disease , congenital heart defects , infections, and aging.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "coronary_artery_disease",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atrialfibrillation.html",
+      "evidence": "high blood pressure , coronary artery disease , congenital heart defects , infections, and aging.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "aging",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03612934-62f4-4002-85af-6c66cd172acb",
+      "evidence": "Digoxin is indicated for the control of ventricular response rate in adult patients with chronic atrial fibrillation.",
+      "review_status": "unreviewed",
+      "source": "atrial_fibrillation",
+      "target": "digoxin",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "type_2_diabetes",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "heart_disease",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "stroke",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "metabolic_syndrome",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "osteoarthritis",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "sleep_apnea",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "including: Type 2 diabetes . Heart disease . High blood pressure . Stroke . Metabolic syndrome . Osteoarthritis . Sleep apnea . Pregnancy problems . Fertility problems . Some cancers.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "fertility_problems",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "Other factors include your: Genetic makeup Eating habits Sex Race or ethnicity Physical activity level",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "genetic_makeup",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "Other factors include your: Genetic makeup Eating habits Sex Race or ethnicity Physical activity level",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "eating_habits",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "Other factors include your: Genetic makeup Eating habits Sex Race or ethnicity Physical activity level",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "physical_activity_level",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "Calculate your BMI , to check your risk for certain diseases.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "bmi",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/obesity.html",
+      "evidence": "Weight-loss medicines to treat obesity.",
+      "review_status": "unreviewed",
+      "source": "obesity",
+      "target": "weight_loss_medicines",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atherosclerosis.html",
+      "evidence": "High blood pressure",
+      "review_status": "unreviewed",
+      "source": "atherosclerosis",
+      "target": "hypertension",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atherosclerosis.html",
+      "evidence": "High blood cholesterol",
+      "review_status": "unreviewed",
+      "source": "atherosclerosis",
+      "target": "high_blood_cholesterol",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atherosclerosis.html",
+      "evidence": "you may have a bruit.",
+      "review_status": "unreviewed",
+      "source": "carotid_artery_disease",
+      "target": "bruit",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Pain, numbness, achiness, or heaviness in the leg muscles.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "pain",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Weak or absent pulses in the legs or feet",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "weak_or_absent_pulses",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Sores or wounds on the toes, feet, or legs that heal slowly, poorly, or not at all",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "sores_or_wounds",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "A pale or bluish color to the skin",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "pale_or_bluish_color",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Erectile dysfunction, especially among men who have diabetes",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "erectile_dysfunction",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "The main risk factor for PAD is smoking.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "smoking",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Other risk factors include older age and diseases like diabetes, high blood cholesterol, high blood pressure, heart disease, and stroke.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "diabetes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Other risk factors include older age and diseases like diabetes, high blood cholesterol, high blood pressure, heart disease, and stroke.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "high_blood_cholesterol",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Doctors diagnose PAD with a physical exam and heart and imaging tests.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "physical_exam",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "Doctors diagnose PAD with a physical exam and heart and imaging tests.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "imaging_tests",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "can sometimes lead to amputation of the foot or leg.",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "amputation",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/peripheralarterialdisease.html",
+      "evidence": "PAD can increase your risk of heart attack , stroke , and transient ischemic attack .",
+      "review_status": "unreviewed",
+      "source": "peripheral_arterial_disease",
+      "target": "myocardial_infarction",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "If the kidney damage gets worse, your kidneys may fail.",
+      "review_status": "unreviewed",
+      "source": "kidney_disease",
+      "target": "kidney_failure",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "A creatinine urine test",
+      "review_status": "unreviewed",
+      "source": "kidney_disease",
+      "target": "creatinine_urine_test",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "An estimated glomerular filtration rate (eGFR) blood test",
+      "review_status": "unreviewed",
+      "source": "kidney_disease",
+      "target": "egfr_blood_test",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "Taking diabetes medicines as prescribed",
+      "review_status": "unreviewed",
+      "source": "kidney_disease",
+      "target": "diabetes_medicines",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "evidence": "Numbness in your hands, legs, or feet",
+      "review_status": "unreviewed",
+      "source": "diabetic_neuropathy",
+      "target": "numbness",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "evidence": "Problems with sexual function",
+      "review_status": "unreviewed",
+      "source": "diabetic_neuropathy",
+      "target": "problems_with_sexual_function",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "evidence": "Urinary problems",
+      "review_status": "unreviewed",
+      "source": "diabetic_neuropathy",
+      "target": "urinary_problems",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "evidence": "Dizziness when you change positions quickly",
+      "review_status": "unreviewed",
+      "source": "diabetic_neuropathy",
+      "target": "dizziness",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "evidence": "Your doctor will diagnose diabetic neuropathy with a physical exam",
+      "review_status": "unreviewed",
+      "source": "diabetic_neuropathy",
+      "target": "physical_exam",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticnerveproblems.html",
+      "evidence": "Your doctor will diagnose diabetic neuropathy with a physical exam and nerve tests.",
+      "review_status": "unreviewed",
+      "source": "diabetic_neuropathy",
+      "target": "nerve_tests",
+      "key": 0
+    },
+    {
+      "relationship": "HAS_COMPLICATION",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabeticeyeproblems.html",
+      "evidence": "retinal detachment , where the retina is pulled away from its normal position at the back of your eye.",
+      "review_status": "unreviewed",
+      "source": "diabetic_retinopathy",
+      "target": "retinal_detachment",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atherosclerosis.html",
+      "evidence": "you may have pain, aching, heaviness, or cramping in the legs",
+      "review_status": "unreviewed",
+      "source": "peripheral_artery_disease",
+      "target": "pain_in_legs",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atherosclerosis.html",
+      "evidence": "weakness or numbness on one side of the body or face",
+      "review_status": "unreviewed",
+      "source": "vertebral_artery_disease",
+      "target": "weakness_or_numbness_on_one_side_of_the_body_or_face",
+      "key": 0
+    },
+    {
+      "relationship": "PRESENTS_WITH",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/atherosclerosis.html",
+      "evidence": "severe pain after meals",
+      "review_status": "unreviewed",
+      "source": "mesenteric_artery_ischemia",
+      "target": "severe_pain_after_meals",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "evidence": "ZITUVIMET is not recommended in patients with type 1 diabetes mellitus.",
+      "review_status": "unreviewed",
+      "source": "zituvimet",
+      "target": "type_1_diabetes_mellitus",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "evidence": "History of a serious hypersensitivity reaction to sitagliptin, metformin, or any of the excipients in ZITUVIMET.",
+      "review_status": "unreviewed",
+      "source": "zituvimet",
+      "target": "hypersensitivity_reaction",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "evidence": "Concomitant use of these drugs with ZITUVIMET may increase the risk for lactic acidosis.",
+      "review_status": "unreviewed",
+      "source": "zituvimet",
+      "target": "carbonic_anhydrase_inhibitors",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "evidence": "Coadministration of ZITUVIMET with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia.",
+      "review_status": "unreviewed",
+      "source": "zituvimet",
+      "target": "insulin_secretagogues",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "evidence": "Coadministration of ZITUVIMET with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia.",
+      "review_status": "unreviewed",
+      "source": "zituvimet",
+      "target": "insulin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "evidence": "Alcohol is known to potentiate the effect of metformin on lactate metabolism.",
+      "review_status": "unreviewed",
+      "source": "zituvimet",
+      "target": "alcohol",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ad21db3-2b1c-4ed9-a687-bdd6a74d0aae",
+      "evidence": "BASAGLAR ® is indicated to improve glycemic control in adults and pediatric patients with type 1 diabetes mellitus and in adults with type 2 diabetes mellitus.",
+      "review_status": "unreviewed",
+      "source": "type_1_diabetes_mellitus",
+      "target": "insulin_glargine",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fdd0255-0055-65f3-b2c0-db8fbb87beae",
+      "evidence": "Not recommended for use to improve glycemic control in patients with type 1 diabetes mellitus. It may increase the risk of diabetic ketoacidosis in these patients",
+      "review_status": "unreviewed",
+      "source": "empagliflozin",
+      "target": "type_1_diabetes_mellitus",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fdd0255-0055-65f3-b2c0-db8fbb87beae",
+      "evidence": "acute or chronic metabolic acidosis, including diabetic ketoacidosis",
+      "review_status": "unreviewed",
+      "source": "empagliflozin",
+      "target": "metabolic_acidosis",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e946ba3-02c4-4a10-9d5e-f2d87b534dc3",
+      "evidence": "UGT enzyme inducers decrease canagliflozin exposure which may reduce the effectiveness of INVOKANA.",
+      "review_status": "unreviewed",
+      "source": "canagliflozin",
+      "target": "ugt_enzyme_inducers",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e946ba3-02c4-4a10-9d5e-f2d87b534dc3",
+      "evidence": "The risk of hypoglycemia is increased when INVOKANA is used concomitantly with insulin secretagogues (e.g., sulfonylurea) or insulin.",
+      "review_status": "unreviewed",
+      "source": "canagliflozin",
+      "target": "insulin_secretagogues",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e946ba3-02c4-4a10-9d5e-f2d87b534dc3",
+      "evidence": "Concomitant use of an SGLT2 inhibitor with lithium may decrease serum lithium concentrations.",
+      "review_status": "unreviewed",
+      "source": "canagliflozin",
+      "target": "lithium",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+      "evidence": "patients with diabetes or hyperlipidemia",
+      "review_status": "unreviewed",
+      "source": "cardiovascular_disease",
+      "target": "diabetes",
+      "key": 0
+    },
+    {
+      "relationship": "RISK_FACTOR",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+      "evidence": "patients with diabetes or hyperlipidemia",
+      "review_status": "unreviewed",
+      "source": "cardiovascular_disease",
+      "target": "hyperlipidemia",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03612934-62f4-4002-85af-6c66cd172acb",
+      "evidence": "Amiodarone 70% NA",
+      "review_status": "unreviewed",
+      "source": "digoxin",
+      "target": "amiodarone",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03612934-62f4-4002-85af-6c66cd172acb",
+      "evidence": "Verapamil 50-75% NA",
+      "review_status": "unreviewed",
+      "source": "digoxin",
+      "target": "verapamil",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "contraindicated in patients with: • A personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "review_status": "unreviewed",
+      "source": "semaglutide",
+      "target": "medullary_thyroid_carcinoma",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "contraindicated in patients with: • A personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "review_status": "unreviewed",
+      "source": "semaglutide",
+      "target": "multiple_endocrine_neoplasia_syndrome_type_2",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "Patients receiving RYBELSUS or OZEMPIC tablets in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia",
+      "review_status": "unreviewed",
+      "source": "semaglutide",
+      "target": "insulin_secretagogue",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "Patients receiving RYBELSUS or OZEMPIC tablets in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia",
+      "review_status": "unreviewed",
+      "source": "semaglutide",
+      "target": "insulin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "Levothyroxine exposure was increased 33% (90% CI: 1.25 to 1.42) when administered with semaglutide tablets",
+      "review_status": "unreviewed",
+      "source": "semaglutide",
+      "target": "levothyroxine",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+      "evidence": "to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction or non-fatal stroke) in adults with type 2 diabetes mellitus who are at high risk for these events.",
+      "review_status": "unreviewed",
+      "source": "major_adverse_cardiovascular_events",
+      "target": "semaglutide",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0450d8a2-a88e-4849-9788-ed4f5246f223",
+      "evidence": "Liraglutide injection is contraindicated in patients with a: personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "review_status": "unreviewed",
+      "source": "liraglutide_injection",
+      "target": "medullary_thyroid_carcinoma",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0450d8a2-a88e-4849-9788-ed4f5246f223",
+      "evidence": "Liraglutide injection is contraindicated in patients with a: personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "review_status": "unreviewed",
+      "source": "liraglutide_injection",
+      "target": "multiple_endocrine_neoplasia_syndrome_type_2",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0450d8a2-a88e-4849-9788-ed4f5246f223",
+      "evidence": "Patients receiving liraglutide injection in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia",
+      "review_status": "unreviewed",
+      "source": "liraglutide_injection",
+      "target": "insulin_secretagogues",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0450d8a2-a88e-4849-9788-ed4f5246f223",
+      "evidence": "Patients receiving liraglutide injection in combination with an insulin secretagogue (e.g., sulfonylurea) or insulin may have an increased risk of hypoglycemia",
+      "review_status": "unreviewed",
+      "source": "liraglutide_injection",
+      "target": "insulin",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a4716d0-9c9c-4bc3-a8f1-6784599aae89",
+      "evidence": "TRULICITY is contraindicated in patients with: Personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2) [see Warnings and Precautions ( 5.1 )] .",
+      "review_status": "unreviewed",
+      "source": "dulaglutide",
+      "target": "medullary_thyroid_carcinoma",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a4716d0-9c9c-4bc3-a8f1-6784599aae89",
+      "evidence": "TRULICITY is contraindicated in patients with: Personal or family history of medullary thyroid carcinoma (MTC) or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2) [see Warnings and Precautions ( 5.1 )] .",
+      "review_status": "unreviewed",
+      "source": "dulaglutide",
+      "target": "multiple_endocrine_neoplasia_syndrome_type_2",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a4716d0-9c9c-4bc3-a8f1-6784599aae89",
+      "evidence": "Monitor drug levels of oral medications with a narrow therapeutic index (e.g., warfarin) when concomitantly administered with TRULICITY.",
+      "review_status": "unreviewed",
+      "source": "dulaglutide",
+      "target": "warfarin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a4716d0-9c9c-4bc3-a8f1-6784599aae89",
+      "evidence": "When initiating TRULICITY, consider reducing the dose of concomitantly administered insulin secretagogues (such as sulfonylureas) or insulin to reduce the risk of hypoglycemia [see Warnings and Precautions ( 5.3 ) and Adverse Reactions ( 6.1 )].",
+      "review_status": "unreviewed",
+      "source": "dulaglutide",
+      "target": "sulfonylurea",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a4716d0-9c9c-4bc3-a8f1-6784599aae89",
+      "evidence": "When initiating TRULICITY, consider reducing the dose of concomitantly administered insulin secretagogues (such as sulfonylureas) or insulin to reduce the risk of hypoglycemia [see Warnings and Precautions ( 5.3 ) and Adverse Reactions ( 6.1 )].",
+      "review_status": "unreviewed",
+      "source": "dulaglutide",
+      "target": "insulin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+      "evidence": "Concomitant use of drugs that increase bleeding risk, antibiotics, antifungals, botanical (herbal) products, and inhibitors and inducers of CYP2C9, 1A2, or 3A4.",
+      "review_status": "unreviewed",
+      "source": "warfarin",
+      "target": "antibiotic",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+      "evidence": "Concomitant use of drugs that increase bleeding risk, antibiotics, antifungals, botanical (herbal) products, and inhibitors and inducers of CYP2C9, 1A2, or 3A4.",
+      "review_status": "unreviewed",
+      "source": "warfarin",
+      "target": "antifungal",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+      "evidence": "Concomitant use of drugs that increase bleeding risk, antibiotics, antifungals, botanical (herbal) products, and inhibitors and inducers of CYP2C9, 1A2, or 3A4.",
+      "review_status": "unreviewed",
+      "source": "warfarin",
+      "target": "botanical",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "A potential interaction between oral miconazole and oral hypoglycemic agents leading to severe hypoglycemia has been reported.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "miconazole",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "In studies assessing the effect of colesevelam on the pharmacokinetics of glipizide ER in healthy volunteers, reductions in glipizide AUC 0-∞ and C max of 12% and 13%, respectively were observed when colesevelam was co-administered with glipizide ER.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "colesevelam",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "The hypoglycemic action of sulfonylureas may be potentiated by certain drugs including non-steroidal anti-inflammatory agents, some azoles, and other drugs that are highly protein bound, salicylates, sulfonamides, chloramphenicol, probenecid, coumarins, monoamine oxidase inhibitors, quinolones and beta-adrenergic blocking agents.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "non_steroidal_anti_inflammatory_agents",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "These drugs include the thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blocking drugs, and isoniazid.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "thiazides",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "These drugs include the thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blocking drugs, and isoniazid.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "corticosteroids",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "These drugs include the thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blocking drugs, and isoniazid.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "phenothiazines",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "These drugs include the thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blocking drugs, and isoniazid.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "calcium_channel_blocking_drugs",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00729e82-150a-464a-abe7-a3319721fbdb",
+      "evidence": "The hypoglycemic action of sulfonylureas may be potentiated by certain drugs including non-steroidal anti-inflammatory agents, some azoles, and other drugs that are highly protein bound, salicylates, sulfonamides, chloramphenicol, probenecid, coumarins, monoamine oxidase inhibitors, quinolones and beta-adrenergic blocking agents.",
+      "review_status": "unreviewed",
+      "source": "glipizide",
+      "target": "beta_adrenergic_blocking_agents",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0003458f-352a-46fa-9d99-230daa76ae29",
+      "evidence": "Glimepiride tablets should not be used for the treatment of type 1 diabetes mellitus or diabetic ketoacidosis",
+      "review_status": "unreviewed",
+      "source": "glimepiride",
+      "target": "type_1_diabetes_mellitus",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0003458f-352a-46fa-9d99-230daa76ae29",
+      "evidence": "Glimepiride tablets should not be used for the treatment of type 1 diabetes mellitus or diabetic ketoacidosis",
+      "review_status": "unreviewed",
+      "source": "glimepiride",
+      "target": "diabetic_ketoacidosis",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0003458f-352a-46fa-9d99-230daa76ae29",
+      "evidence": "Severe hypoglycemia can occur when glimepiride and oral miconazole are used concomitantly",
+      "review_status": "unreviewed",
+      "source": "glimepiride",
+      "target": "miconazole",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0003458f-352a-46fa-9d99-230daa76ae29",
+      "evidence": "Fluconazole may inhibit the metabolism of glimepiride, causing increased plasma concentrations of glimepiride which may lead to hypoglycemia",
+      "review_status": "unreviewed",
+      "source": "glimepiride",
+      "target": "fluconazole",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0003458f-352a-46fa-9d99-230daa76ae29",
+      "evidence": "Rifampin may induce the metabolism of glimepiride, causing decreased plasma concentrations of glimepiride which may lead to worsening glycemic control",
+      "review_status": "unreviewed",
+      "source": "glimepiride",
+      "target": "rifampin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0003458f-352a-46fa-9d99-230daa76ae29",
+      "evidence": "Colesevelam can reduce the maximum plasma concentration and total exposure of glimepiride when the two are coadministered",
+      "review_status": "unreviewed",
+      "source": "glimepiride",
+      "target": "colesevelam",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "Pioglitazone tablets should not be used to treat type 1 diabetes or diabetic ketoacidosis, as it would not be effective in these settings.",
+      "review_status": "unreviewed",
+      "source": "pioglitazone",
+      "target": "type_1_diabetes_mellitus",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "Pioglitazone tablets should not be used to treat type 1 diabetes or diabetic ketoacidosis, as it would not be effective in these settings.",
+      "review_status": "unreviewed",
+      "source": "pioglitazone",
+      "target": "diabetic_ketoacidosis",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "Initiation in patients with established NYHA Class III or IV heart failure [see Boxed Warning ].",
+      "review_status": "unreviewed",
+      "source": "pioglitazone",
+      "target": "heart_failure",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "Strong CYP2C8 inhibitors (e.g., gemfibrozil) increase pioglitazone concentrations.",
+      "review_status": "unreviewed",
+      "source": "pioglitazone",
+      "target": "gemfibrozil",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "CYP2C8 inducers (e.g., rifampin) may decrease pioglitazone concentrations.",
+      "review_status": "unreviewed",
+      "source": "pioglitazone",
+      "target": "rifampin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0331400c-b163-4856-bfb0-965470247cb3",
+      "evidence": "Topiramate may decrease pioglitazone concentrations.",
+      "review_status": "unreviewed",
+      "source": "pioglitazone",
+      "target": "topiramate",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00afce9b-48c9-487a-a738-e359c005c707",
+      "evidence": "concomitant use of cyclosporine or gemfibrozil with atorvastatin.",
+      "review_status": "unreviewed",
+      "source": "gemfibrozil",
+      "target": "atorvastatin",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=074fe718-88d8-365c-e063-6394a90a299d",
+      "evidence": "Enalapril maleate is contraindicated in patients who are hypersensitive to this product and in patients with a history of angioedema related to previous treatment with an angiotensin-converting enzyme inhibitor",
+      "review_status": "unreviewed",
+      "source": "enalapril_maleate",
+      "target": "angioedema",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=074fe718-88d8-365c-e063-6394a90a299d",
+      "evidence": "in patients with hereditary or idiopathic angioedema",
+      "review_status": "unreviewed",
+      "source": "enalapril_maleate",
+      "target": "hereditary_angioedema",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=074fe718-88d8-365c-e063-6394a90a299d",
+      "evidence": "effective alone or in combination with other antihypertensive agents, especially thiazide-type diuretics",
+      "review_status": "unreviewed",
+      "source": "enalapril_maleate",
+      "target": "thiazide_type_diuretics",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=074fe718-88d8-365c-e063-6394a90a299d",
+      "evidence": "coadministration of NSAIDs, including selective COX-2 inhibitors, with ACE inhibitors, including enalapril, may result in deterioration of renal function",
+      "review_status": "unreviewed",
+      "source": "enalapril_maleate",
+      "target": "nsaids",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01da05d8-e72e-4208-bf92-a5cd929f15ab",
+      "evidence": "Angioedema related to previous treatment with an ACE inhibitor, or a history of hereditary or idiopathic angioedema.",
+      "review_status": "unreviewed",
+      "source": "ramipril",
+      "target": "angioedema",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01da05d8-e72e-4208-bf92-a5cd929f15ab",
+      "evidence": "Ramipril is contraindicated in patients who are hypersensitive to this product or any other ACE inhibitor (e.g., a patient who has experienced angioedema during therapy with any other ACE inhibitor).",
+      "review_status": "unreviewed",
+      "source": "ramipril",
+      "target": "angioedema",
+      "key": 1
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+      "evidence": "ENTRESTO is contraindicated: in patients with hypersensitivity to any component in patients with a history of angioedema related to previous ACE inhibitor or ARB therapy",
+      "review_status": "unreviewed",
+      "source": "entresto",
+      "target": "angioedema",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+      "evidence": "concomitant use of ENTRESTO with aliskiren is contraindicated in patients with diabetes",
+      "review_status": "unreviewed",
+      "source": "entresto",
+      "target": "aliskiren",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+      "evidence": "concomitant use of potassium-sparing diuretics (e.g., spironolactone, triamterene, amiloride), potassium supplements, or salt substitutes containing potassium may lead to increases in serum potassium",
+      "review_status": "unreviewed",
+      "source": "entresto",
+      "target": "potassium_sparing_diuretics",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+      "evidence": "concomitant use of NSAIDs, including COX-2 inhibitors, with ENTRESTO may result in worsening of renal function",
+      "review_status": "unreviewed",
+      "source": "entresto",
+      "target": "nsaids",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f",
+      "evidence": "increased risk of lithium toxicity",
+      "review_status": "unreviewed",
+      "source": "entresto",
+      "target": "lithium",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Edema Furosemide tablets are indicated in adults and pediatric patients for the treatment of edema associated with congestive heart failure, cirrhosis of the liver, and renal disease, including the nephrotic syndrome.",
+      "review_status": "unreviewed",
+      "source": "nephrotic_syndrome",
+      "target": "furosemide",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Edema Furosemide tablets are indicated in adults and pediatric patients for the treatment of edema associated with congestive heart failure, cirrhosis of the liver, and renal disease, including the nephrotic syndrome.",
+      "review_status": "unreviewed",
+      "source": "cirrhosis_of_the_liver",
+      "target": "furosemide",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Edema Furosemide tablets are indicated in adults and pediatric patients for the treatment of edema associated with congestive heart failure, cirrhosis of the liver, and renal disease, including the nephrotic syndrome.",
+      "review_status": "unreviewed",
+      "source": "renal_disease",
+      "target": "furosemide",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Furosemide tablets are contraindicated in patients with anuria",
+      "review_status": "unreviewed",
+      "source": "furosemide",
+      "target": "anuria",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Furosemide may increase the ototoxic potential of aminoglycoside antibiotics",
+      "review_status": "unreviewed",
+      "source": "furosemide",
+      "target": "aminoglycoside_antibiotics",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Furosemide should not be used concomitantly with ethacrynic acid because of the possibility of ototoxicity.",
+      "review_status": "unreviewed",
+      "source": "furosemide",
+      "target": "ethacrynic_acid",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "There is a risk of ototoxic effects if cisplatin and furosemide are given concomitantly.",
+      "review_status": "unreviewed",
+      "source": "furosemide",
+      "target": "cisplatin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+      "evidence": "Lithium generally should not be given with diuretics because they reduce lithium's renal clearance and add a high risk of lithium toxicity.",
+      "review_status": "unreviewed",
+      "source": "furosemide",
+      "target": "lithium",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08738ad4-1607-4d55-af71-6790477353bd",
+      "evidence": "Spironolactone is contraindicated in the patients with: Hyperkalemia Addison’s disease Concomitant use of eplerenone",
+      "review_status": "unreviewed",
+      "source": "spironolactone",
+      "target": "hyperkalemia",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08738ad4-1607-4d55-af71-6790477353bd",
+      "evidence": "Spironolactone is contraindicated in the patients with: Hyperkalemia Addison’s disease Concomitant use of eplerenone",
+      "review_status": "unreviewed",
+      "source": "spironolactone",
+      "target": "addison_s_disease",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08738ad4-1607-4d55-af71-6790477353bd",
+      "evidence": "Lithium: Increased risk of lithium toxicity ( 7.2 ).",
+      "review_status": "unreviewed",
+      "source": "spironolactone",
+      "target": "lithium",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08738ad4-1607-4d55-af71-6790477353bd",
+      "evidence": "NSAIDs: May reduce the diuretic, natriuretic and antihypertensive effect of spironolactone ( 7.3 ).",
+      "review_status": "unreviewed",
+      "source": "spironolactone",
+      "target": "nsaids",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08738ad4-1607-4d55-af71-6790477353bd",
+      "evidence": "Digoxin: spironolactone can interfere with radioimmunologic assays of digoxin exposure ( 7.4) .",
+      "review_status": "unreviewed",
+      "source": "spironolactone",
+      "target": "digoxin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=021cd76a-b093-4704-8410-5e7d01e20a54",
+      "evidence": "Increases in serum lithium concentrations and lithium toxicity have been reported during concomitant administration of lithium with angiotensin II receptor antagonists.",
+      "review_status": "unreviewed",
+      "source": "losartan",
+      "target": "lithium",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+      "evidence": "Do not co-administer aliskiren with telmisartan in patients with diabetes.",
+      "review_status": "unreviewed",
+      "source": "telmisartan",
+      "target": "aliskiren",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+      "evidence": "When telmisartan was co-administered with digoxin, median increases in digoxin peak plasma concentration (49%) and in trough concentration (20%) were observed.",
+      "review_status": "unreviewed",
+      "source": "telmisartan",
+      "target": "digoxin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+      "evidence": "Reversible increases in serum lithium concentrations and toxicity have been reported during concomitant administration of lithium with angiotensin II receptor antagonists including telmisartan.",
+      "review_status": "unreviewed",
+      "source": "telmisartan",
+      "target": "lithium",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525",
+      "evidence": "co-administration of NSAIDs, including selective COX-2 inhibitors, with angiotensin II receptor antagonists, including telmisartan, may result in deterioration of renal function",
+      "review_status": "unreviewed",
+      "source": "telmisartan",
+      "target": "nsaids",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02797697-300a-43db-92cf-9b78f08626be",
+      "evidence": "Reduce low-density lipoprotein cholesterol (LDL-C) in adults with primary hyperlipidemia.",
+      "review_status": "unreviewed",
+      "source": "primary_hyperlipidemia",
+      "target": "rosuvastatin",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00896fff-081d-4553-be8c-1999a8a73dda",
+      "evidence": "As an adjunct to diet to reduce low-density lipoprotein cholesterol (LDL-C): In adults with primary hyperlipidemia.",
+      "review_status": "unreviewed",
+      "source": "primary_hyperlipidemia",
+      "target": "simvastatin",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02797697-300a-43db-92cf-9b78f08626be",
+      "evidence": "Rosuvastatin tablets is contraindicated in the following conditions: Acute liver failure or decompensated cirrhosis [see Warnings and Precautions ( 5.3 )] .",
+      "review_status": "unreviewed",
+      "source": "rosuvastatin",
+      "target": "acute_liver_failure",
+      "key": 0
+    },
+    {
+      "relationship": "CONTRAINDICATED_IN",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02797697-300a-43db-92cf-9b78f08626be",
+      "evidence": "Rosuvastatin tablets is contraindicated in the following conditions: Acute liver failure or decompensated cirrhosis [see Warnings and Precautions ( 5.3 )] .",
+      "review_status": "unreviewed",
+      "source": "rosuvastatin",
+      "target": "decompensated_cirrhosis",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02797697-300a-43db-92cf-9b78f08626be",
+      "evidence": "Cyclosporine increased rosuvastatin exposure 7-fold. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with rosuvastatin.",
+      "review_status": "unreviewed",
+      "source": "rosuvastatin",
+      "target": "cyclosporine",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02797697-300a-43db-92cf-9b78f08626be",
+      "evidence": "Cyclosporine increased rosuvastatin exposure 7-fold. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with rosuvastatin.",
+      "review_status": "unreviewed",
+      "source": "rosuvastatin",
+      "target": "gemfibrozil",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02797697-300a-43db-92cf-9b78f08626be",
+      "evidence": "Warfarin : Obtain INR prior to starting rosuvastatin. Monitor INR frequently until stable upon initiation, dose titration or discontinuation.",
+      "review_status": "unreviewed",
+      "source": "rosuvastatin",
+      "target": "warfarin",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00896fff-081d-4553-be8c-1999a8a73dda",
+      "evidence": "Simvastatin tablets USP are indicated: To reduce the risk of total mortality by reducing risk of coronary heart disease death, non-fatal myocardial infarction and stroke, and the need for coronary and non-coronary revascularization procedures in adults with established coronary heart disease, cerebrovascular disease, peripheral vascular disease, and/or diabetes, who are at high risk of coronary heart disease events.",
+      "review_status": "unreviewed",
+      "source": "cerebrovascular_disease",
+      "target": "simvastatin",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00896fff-081d-4553-be8c-1999a8a73dda",
+      "evidence": "Simvastatin tablets USP are indicated: To reduce the risk of total mortality by reducing risk of coronary heart disease death, non-fatal myocardial infarction and stroke, and the need for coronary and non-coronary revascularization procedures in adults with established coronary heart disease, cerebrovascular disease, peripheral vascular disease, and/or diabetes, who are at high risk of coronary heart disease events.",
+      "review_status": "unreviewed",
+      "source": "peripheral_vascular_disease",
+      "target": "simvastatin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Combined P-gp and strong CYP3A4 inhibitors (e.g., ketoconazole, itraconazole, ritonavir)",
+      "review_status": "unreviewed",
+      "source": "apixaban",
+      "target": "ketoconazole",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Combined P-gp and strong CYP3A4 inhibitors (e.g., ketoconazole, itraconazole, ritonavir)",
+      "review_status": "unreviewed",
+      "source": "apixaban",
+      "target": "ritonavir",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Clarithromycin Although clarithromycin is a combined P-gp and strong CYP3A4 inhibitor",
+      "review_status": "unreviewed",
+      "source": "apixaban",
+      "target": "clarithromycin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Coadministration of antiplatelet agents, fibrinolytics, heparin, aspirin, and chronic NSAID use increases the risk of bleeding.",
+      "review_status": "unreviewed",
+      "source": "apixaban",
+      "target": "aspirin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Coadministration of antiplatelet agents, fibrinolytics, heparin, aspirin, and chronic NSAID use increases the risk of bleeding.",
+      "review_status": "unreviewed",
+      "source": "apixaban",
+      "target": "warfarin",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Apixaban tablets are indicated to reduce the risk of stroke and systemic embolism in patients with nonvalvular atrial fibrillation.",
+      "review_status": "unreviewed",
+      "source": "nonvalvular_atrial_fibrillation",
+      "target": "apixaban",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Apixaban tablets are indicated for the treatment of DVT.",
+      "review_status": "unreviewed",
+      "source": "deep_vein_thrombosis",
+      "target": "apixaban",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Apixaban tablets are indicated for the treatment of PE.",
+      "review_status": "unreviewed",
+      "source": "pulmonary_embolism",
+      "target": "apixaban",
+      "key": 0
+    },
+    {
+      "relationship": "TREATED_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "evidence": "Apixaban tablets are indicated to reduce the risk of stroke and systemic embolism in patients with nonvalvular atrial fibrillation.",
+      "review_status": "unreviewed",
+      "source": "systemic_embolism",
+      "target": "apixaban",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Opioids: Decreased exposure to clopidogrel. Consider use of parenteral antiplatelet agent. ( 7.3 )",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "opioids",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Nonsteroidal anti-inflammatory drugs (NSAIDs), warfarin, selective serotonin and serotonin norepinephrine reuptake inhibitors (SSRIs, SNRIs): Increases risk of bleeding. ( 7.4 , 7.5 , 7.6 )",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "nonsteroidal_anti_inflammatory_drugs",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Although the administration of clopidogrel 75 mg per day did not modify the pharmacokinetics of S-warfarin (a CYP2C9 substrate) or INR in patients receiving long-term warfarin therapy, coadministration of clopidogrel with warfarin increases the risk of bleeding because of independent effects on hemostasis.",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "warfarin",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Since selective serotonin reuptake inhibitors (SSRIs) and serotonin norepinephrine reuptake inhibitors (SNRIs) affect platelet activation, the concomitant administration of SSRIs and SNRIs with clopidogrel may increase the risk of bleeding.",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "selective_serotonin_reuptake_inhibitors",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Since selective serotonin reuptake inhibitors (SSRIs) and serotonin norepinephrine reuptake inhibitors (SNRIs) affect platelet activation, the concomitant administration of SSRIs and SNRIs with clopidogrel may increase the risk of bleeding.",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "serotonin_norepinephrine_reuptake_inhibitors",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Coadministration of antiplatelet agents increase the risk of bleeding due to an additive effect.",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "other_antiplatelet_agents",
+      "key": 0
+    },
+    {
+      "relationship": "INTERACTS_WITH",
+      "source_name": "openFDA",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0078fb3d-3595-4ae1-a059-1d5e81c879cf",
+      "evidence": "Clopidogrel increased repaglinide exposures by 3.9-fold to 5.1-fold [see Clinical Pharmacology (12.3) ] .",
+      "review_status": "unreviewed",
+      "source": "clopidogrel",
+      "target": "repaglinide",
+      "key": 0
+    },
+    {
+      "relationship": "DIAGNOSED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "An estimated glomerular filtration rate (eGFR) blood test",
+      "review_status": "source_curated",
+      "source": "diabetic_kidney_disease",
+      "target": "egfr_blood_test",
+      "key": "curated_DIAGNOSED_BY"
+    },
+    {
+      "relationship": "MONITORED_BY",
+      "source_name": "MedlinePlus",
+      "source_url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+      "evidence": "You should get these tests every year if you have type 2 diabetes or have had type 1 diabetes for 5 years or longer.",
+      "review_status": "source_curated",
+      "source": "diabetic_kidney_disease",
+      "target": "egfr_blood_test",
+      "key": "curated_MONITORED_BY"
+    }
+  ]
+}

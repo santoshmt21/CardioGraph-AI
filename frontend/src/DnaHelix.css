@@ -1,0 +1,143 @@
+/* The component fills its parent, so give the parent a height (for example 100vh). */
+.dna {
+  --dna-bg: #fbfcfd;
+  --dna-fg: #10222c;
+  --dna-muted: #5a6e79;
+  --dna-teal: #1ba3c6;
+  --dna-orange: #f28a2e;
+  --dna-steel: #8f9ba4;
+  --dna-panel: #ffffff;
+  --dna-line: #d5e0e6;
+  --dna-on: #0c7592;
+  --dna-on-text: #ffffff;
+
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 14px 16px;
+  background: var(--dna-bg);
+  color: var(--dna-fg);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+.dna--minimal {
+  gap: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.dna--minimal .dna__stage {
+  flex: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  .dna {
+    --dna-bg: #0b1319;
+    --dna-fg: #e6eef2;
+    --dna-muted: #8fa3af;
+    --dna-teal: #35c3e8;
+    --dna-orange: #ff9a3d;
+    --dna-steel: #9aa7b0;
+    --dna-panel: #131e26;
+    --dna-line: #26353f;
+    --dna-on: #35c3e8;
+    --dna-on-text: #06161c;
+    color-scheme: dark;
+  }
+}
+
+.dna__head h1 {
+  margin: 0;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.4rem;
+  letter-spacing: -0.01em;
+}
+.dna__head p {
+  margin: 2px 0 0;
+  color: var(--dna-muted);
+  font-size: 0.85rem;
+}
+
+.dna__stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+.dna__stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+  border-radius: 12px;
+}
+.dna__stage canvas:active {
+  cursor: grabbing;
+}
+.dna__stage canvas:focus-visible {
+  outline: 2px solid var(--dna-on);
+  outline-offset: -2px;
+}
+.dna__hint {
+  position: absolute;
+  left: 10px;
+  bottom: 8px;
+  margin: 0;
+  color: var(--dna-muted);
+  font-size: 0.78rem;
+  pointer-events: none;
+}
+
+.dna__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.dna__controls button {
+  min-height: 40px;
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 500;
+  color: var(--dna-fg);
+  background: var(--dna-panel);
+  border: 1px solid var(--dna-line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.dna__controls button[aria-pressed="true"] {
+  background: var(--dna-on);
+  color: var(--dna-on-text);
+  border-color: var(--dna-on);
+}
+.dna__controls button:focus-visible,
+.dna__controls input:focus-visible {
+  outline: 2px solid var(--dna-on);
+  outline-offset: 2px;
+}
+.dna__speed {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dna-muted);
+}
+.dna__speed input {
+  width: 110px;
+  accent-color: var(--dna-on);
+}
+.dna__stat {
+  margin-left: auto;
+  color: var(--dna-muted);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 520px) {
+  .dna__stat {
+    margin-left: 0;
+    width: 100%;
+  }
+}

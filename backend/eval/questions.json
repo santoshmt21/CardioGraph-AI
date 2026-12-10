@@ -1,0 +1,110 @@
+
+[
+  {
+    "id": "Q01",
+    "category": "multi_hop",
+    "question": "What is the relationship between type 2 diabetes and eGFR?",
+    "expected_concepts": [
+      ["kidney disease", "nephropathy", "kidney damage"],
+      ["egfr", "glomerular filtration rate"],
+      ["kidney function", "filtering", "filtration"]
+    ],
+    "expected_path": [
+      "type_2_diabetes",
+      "diabetic_kidney_disease",
+      "egfr"
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "multi_hop",
+    "question": "How can diabetes contribute to chronic kidney disease and impaired kidney function?",
+    "expected_concepts": [
+      ["diabetes"],
+      ["kidney damage", "kidney disease"],
+      ["filtering", "filtration", "kidney function"]
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "single_hop",
+    "question": "What are the complications of hypertension?",
+    "expected_concepts": [
+      ["heart attack", "myocardial infarction"],
+      ["stroke"],
+      ["heart failure"],
+      ["kidney failure", "kidney disease"]
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "single_hop",
+    "question": "What are the common symptoms of type 2 diabetes?",
+    "expected_concepts": [
+      ["thirst"],
+      ["urination", "urinate"],
+      ["fatigue", "tiredness"],
+      ["blurred vision", "blurry vision"]
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "single_hop",
+    "question": "What is the role of HbA1c testing in diabetes?",
+    "expected_concepts": [
+      ["blood glucose", "blood sugar"],
+      ["three months", "2 to 3 months", "past few months", "2-3 months"],
+      ["diagnosis", "diagnose", "monitor"]
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "general",
+    "question": "What is chronic kidney disease?",
+    "expected_concepts": [
+      ["kidney"],
+      ["damage", "loss of function"],
+      ["filter", "waste"]
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "general",
+    "question": "What is atrial fibrillation?",
+    "expected_concepts": [
+      ["irregular"],
+      ["heart rhythm", "heartbeat", "arrhythmia"],
+      ["stroke"]
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "general",
+    "question": "What is heart failure?",
+    "expected_concepts": [
+      ["heart"],
+      ["pump", "pumping"],
+      ["blood"]
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "single_hop",
+    "question": "How is obesity related to the risk of type 2 diabetes?",
+    "expected_concepts": [
+      ["obesity", "overweight"],
+      ["risk"],
+      ["type 2 diabetes"]
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "general",
+    "question": "What is coronary artery disease?",
+    "expected_concepts": [
+      ["coronary arteries", "coronary artery"],
+      ["plaque", "atherosclerosis"],
+      ["blood flow", "blood supply"]
+    ]
+  }
+]

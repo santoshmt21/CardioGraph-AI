@@ -1,0 +1,63 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+venv_prod/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Downloaded models
+backend/models/
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Raw datasets
+backend/data/raw/
+data/raw/
+
+# Temporary files
+*.pkl
+*.npy
+*.wav
+*.mp3
+*.webm
+
+# Development backups
+backend/retrieval/vector_backup.py
+backend/requirements-full.txt
+backend/data/processed/*_backup.json
+backend/data/processed/extracted_graph.json
+
+# Previous evaluation results
+backend/eval/results/*_v1.json
+backend/eval/results/*_pre_onnx.json
+
+# Vector index
+*.faiss
+!backend/data/processed/vector_index.faiss
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
